@@ -1,0 +1,23 @@
+{
+  "name": "gotipath-component-library",
+  "version": "1.0.0",
+  "bin": {
+    "gotipath-component-library": "dist/index.ts"
+  },
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsup"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "fs-extra": "^11.2.0",
+    "execa": "^9.0.0"
+  }
+
+}
